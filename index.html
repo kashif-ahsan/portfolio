@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kashif Ahsan | Personal Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#home">K<span>A</span></a>
+            <div class="nav-controls">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="navbar-toggler" id="navbarToggler" aria-label="Toggle navigation">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <div class="navbar-collapse" id="navbarCollapse">
+                <ul class="navbar-nav">
+                    <li><a class="nav-link active" href="#home">Home</a></li>
+                    <li><a class="nav-link" href="#about">About</a></li>
+                    <li><a class="nav-link" href="#skills">Skills</a></li>
+                    <li><a class="nav-link" href="#projects">Projects</a></li>
+                    <li><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HOME ===== -->
+    <section id="home">
+        <div class="container">
+            <div class="home-wrapper">
+                <div class="hero-avatar">
+                    <img src="myprofile.jpeg" alt="Kashif Ahsan" />
+                </div>
+                <h1>Kashif <span class="highlight">Ahsan</span></h1>
+                <p class="lead" id="typing-text"></p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn-primary"><i class="fas fa-paper-plane"></i> Get in Touch</a>
+                    <a href="#projects" class="btn-outline"><i class="fas fa-code"></i> View My Work</a>
+                </div>
+                <div class="social-icons">
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="section-title text-center">About Me</h2>
+                <p class="section-subtitle">A little bit about who I am</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="https://www.creative-tim.com/blog/content/images/2022/01/which-development-job-is-right-for-you.jpg" alt="Kashif Ahsan - about" />
+                </div>
+                <div class="about-text">
+                    <p>
+                        I'm Kashif Ahsan, a passionate Full-Stack Web Developer building
+                        modern web applications. I thrive at the intersection of design and technology, creating digital
+                        experiences that are both beautiful and functional.
+                    </p>
+                    <p>
+                        My journey started with a fascination for how websites work, and it has evolved into a career
+                        dedicated to solving problems through code. I believe in writing clean, maintainable code and
+                        always strive to learn new technologies.
+                    </p>
+                    <div class="about-stats" id="statsContainer">
+                        <div class="about-stat" data-count="6+">
+                            <strong class="stat-number"></strong><span>+</span>
+                            <span>Months Experience</span>
+                        </div>
+                        <div class="about-stat" data-count="5">
+                            <strong class="stat-number"></strong><span>+</span>
+                            <span>Projects Delivered</span>
+                        </div>
+                        <div class="about-stat" data-count="5">
+                            <strong class="stat-number"></strong><span>+</span>
+                            <span>Happy Clients</span>
+                        </div>
+                        <div class="about-stat" data-count="3">
+                            <strong class="stat-number"></strong>
+                            <span>Awards Won</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="section-title text-center">My Skills</h2>
+                <p class="section-subtitle">Technologies and tools I work with</p>
+            </div>
+            <div class="skills-grid" id="skillsGrid">
+                <div class="skill-card">
+                    <span class="icon"><i class="fab fa-html5"></i></span>
+                    <h5>HTML &amp; CSS</h5>
+                    <p class="skill-desc">Semantic markup &amp; modern styling</p>
+                    <div class="progress-track">
+                        <div class="progress-fill" data-target="95%"></div>
+                    </div>
+                    <div class="progress-label">95%</div>
+                </div>
+                <div class="skill-card">
+                    <span class="icon"><i class="fab fa-js"></i></span>
+                    <h5>JavaScript</h5>
+                    <p class="skill-desc">ES6+, DOM manipulation &amp; more</p>
+                    <div class="progress-track">
+                        <div class="progress-fill" data-target="88%"></div>
+                    </div>
+                    <div class="progress-label">88%</div>
+                </div>
+                <div class="skill-card">
+                    <span class="icon"><i class="fab fa-bootstrap"></i></span>
+                    <h5>Bootstrap</h5>
+                    <p class="skill-desc">Responsive layouts &amp; components</p>
+                    <div class="progress-track">
+                        <div class="progress-fill" data-target="92%"></div>
+                    </div>
+                    <div class="progress-label">92%</div>
+                </div>
+                <div class="skill-card">
+                    <span class="icon"><i class="fab fa-python"></i></span>
+                    <h5>Python</h5>
+                    <p class="skill-desc">Backend development &amp; automation</p>
+                    <div class="progress-track">
+                        <div class="progress-fill" data-target="80%"></div>
+                    </div>
+                    <div class="progress-label">80%</div>
+                </div>
+                <div class="skill-card">
+                    <span class="icon"><i class="fas fa-database"></i></span>
+                    <h5>SQL / Databases</h5>
+                    <p class="skill-desc">PostgreSQL, MySQL, &amp; MongoDB</p>
+                    <div class="progress-track">
+                        <div class="progress-fill" data-target="75%"></div>
+                    </div>
+                    <div class="progress-label">75%</div>
+                </div>
+                <div class="skill-card">
+                    <span class="icon"><i class="fab fa-git-alt"></i></span>
+                    <h5>Git &amp; CI/CD</h5>
+                    <p class="skill-desc">Version control &amp; deployment</p>
+                    <div class="progress-track">
+                        <div class="progress-fill" data-target="85%"></div>
+                    </div>
+                    <div class="progress-label">85%</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="section-title text-center">My Projects</h2>
+                <p class="section-subtitle">Some of the things I've built recently</p>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="card-img">
+                        <img src="https://images.pexels.com/photos/14936128/pexels-photo-14936128.jpeg"
+                            alt="Portfolio Builder" />
+                        <div class="card-overlay">
+                            <span class="overlay-text">View Project</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Portfolio Builder</h5>
+                        <p class="card-text">A drag-and-drop tool that helps creatives build stunning online portfolios
+                            in minutes.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Tailwind</span>
+                            <span class="tech-tag">Node.js</span>
+                        </div>
+                        <a href="#" class="btn-outline-primary">Live Demo <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="card-img">
+                        <img src="weather_dashboard.jpeg" alt="Weather Dashboard" />
+                        <div class="card-overlay">
+                            <span class="overlay-text">View Project</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Weather Dashboard</h5>
+                        <p class="card-text">Real-time weather app with interactive maps and 7-day forecasts for any
+                            location.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">API</span>
+                            <span class="tech-tag">CSS</span>
+                        </div>
+                        <a href="#" class="btn-outline-primary">Live Demo <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="card-img">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjmRx0Eas7IGxszSBYRB0RITj6db4o_QAAaByk29X-Qg&s=10"
+                            alt="E-Commerce Store" />
+                        <div class="card-overlay">
+                            <span class="overlay-text">View Project</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">E-Commerce Store</h5>
+                        <p class="card-text">Full-featured online store with cart, checkout, and admin panel for
+                            inventory management.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                        <a href="#" class="btn-outline-primary">Live Demo <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="card-img">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTxQR0zfHNggda8fe_1ofMHFlHOZNuE6Y7KemkDhMV3A&s=10"
+                            alt="Chat App" />
+                        <div class="card-overlay">
+                            <span class="overlay-text">View Project</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Chat App</h5>
+                        <p class="card-text">Real-time messaging platform with rooms, direct messages, and file sharing.
+                        </p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">WebSocket</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Firebase</span>
+                        </div>
+                        <a href="#" class="btn-outline-primary">Live Demo <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                <div class="project-card">
+                    <div class="card-img">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqKgU0XGk5X9Py7C8KznAyzWKgx9Ph4ccfnJ6WuA1N-w&s=10"
+                            alt="Analytics Dashboard" />
+                        <div class="card-overlay">
+                            <span class="overlay-text">View Project</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Analytics Dashboard</h5>
+                        <p class="card-text">Interactive dashboard with data visualizations, filters, and exportable
+                            reports.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Chart.js</span>
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">D3</span>
+                        </div>
+                        <a href="#" class="btn-outline-primary">Live Demo <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Project 6 -->
+                <div class="project-card">
+                    <div class="card-img">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8zBYGEyu--o3DKgPMkV-9mfVN0IeY_t0H8JDBm5VUPQ&s=10"
+                            alt="Design System" />
+                        <div class="card-overlay">
+                            <span class="overlay-text">View Project</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Design System</h5>
+                        <p class="card-text">A component library and style guide for building consistent, accessible
+                            UIs.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Storybook</span>
+                            <span class="tech-tag">Sass</span>
+                            <span class="tech-tag">Figma</span>
+                        </div>
+                        <a href="#" class="btn-outline-primary">Live Demo <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="section-title text-center">Get In Touch</h2>
+                <p class="section-subtitle">Have a question or want to work together? Let's talk.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <div style="position:relative;">
+                                <i class="fas fa-user"
+                                    style="position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--gray-400);"></i>
+                                <input type="text" id="name" placeholder="Enter your name" style="padding-left:44px;"
+                                    required />
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <div style="position:relative;">
+                                <i class="fas fa-envelope"
+                                    style="position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--gray-400);"></i>
+                                <input type="email" id="email" placeholder="Enter your email" style="padding-left:44px;"
+                                    required />
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <div style="position:relative;">
+                                <i class="fas fa-comment"
+                                    style="position:absolute;left:14px;top:18px;color:var(--gray-400);"></i>
+                                <textarea id="message" rows="5" placeholder="Your message here..."
+                                    style="padding-left:44px;" required></textarea>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-primary"><i class="fas fa-paper-plane"></i> Send
+                            Message</button>
+                    </form>
+                    <div class="form-feedback" id="formFeedback">
+                        <div class="alert">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Thanks for reaching out! I'll get back to you soon.</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <h4>Let's Connect</h4>
+                    <p style="color:var(--gray-500);margin-bottom:1.5rem;">
+                        I'm always open to new opportunities, collaborations, or just a friendly chat.
+                    </p>
+                    <div class="contact-info-item">
+                        <div class="icon-circle"><i class="fas fa-envelope"></i></div>
+                        <div class="info-text">
+                            kashif.ahsan@email.com
+                            <small>Email</small>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="icon-circle"><i class="fas fa-phone"></i></div>
+                        <div class="info-text">
+                            +92 302 1912652
+                            <small>Phone</small>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="icon-circle"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="info-text">
+                            Abbottabad, Pakistan
+                            <small>Location</small>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="icon-circle"><i class="fas fa-clock"></i></div>
+                        <div class="info-text">
+                            Mon – Fri, 9 AM – 6 PM
+                            <small>Working Hours</small>
+                        </div>
+                    </div>
+                    <hr />
+                    <div class="social-icons" style="justify-content:flex-start;">
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== BACK TO TOP ===== -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 <strong>Kashif Ahsan</strong> &mdash; Built with <span class="heart">❤</span>
+</p>
+            <small><i class="fas fa-code"></i> Crafted with care</small>
+        </div>
+    </footer>
+
+    <!-- ===== Custom JavaScript ===== -->
+    <script src="script.js" defer></script>
+</body>
+
+</html>
